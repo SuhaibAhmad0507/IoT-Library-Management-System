@@ -1,0 +1,15 @@
+release/main.o
+release/mainwindow.o
+release/addbookdialog.o
+release/adduserdialog.o
+release/issuebookdialog.o
+release/returnbookdialog.o
+release/searchbookdialog.o
+release/inventorydialog.o
+release/moc_mainwindow.o
+release/moc_addbookdialog.o
+release/moc_adduserdialog.o
+release/moc_issuebookdialog.o
+release/moc_returnbookdialog.o
+release/moc_searchbookdialog.o
+release/moc_inventorydialog.o

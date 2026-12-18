@@ -1,0 +1,20 @@
+2A384720911,To Kill a Mockingbird,Harper Lee,available
+3B298347562,1984,George Orwell,available
+4C182347561,Pride and Prejudice,Jane Austen,available
+5D982347239,The Great Gatsby,F. Scott Fitzgerald,available
+6E456728391,The Catcher in the Rye,J.D. Salinger,available
+7F872364781,Brave New World,Aldous Huxley,available
+8G182736455,The Lord of the Rings,J.R.R. Tolkien,issued
+9H981237461,The Hobbit,J.R.R. Tolkien,available
+0I982347123,Harry Potter and the Sorcerer's Stone,J.K. Rowling,available
+1J871236471,The Alchemist,Paulo Coelho,available
+2K981276452,Crime and Punishment,Fyodor Dostoevsky,available
+3L891273645,The Brothers Karamazov,Fyodor Dostoevsky,issued
+4M781236472,The Da Vinci Code,Dan Brown,available
+5N672345671,The Book Thief,Markus Zusak,available
+6O561237458,The Kite Runner,Khaled Hosseini,available
+7P451236749,Animal Farm,George Orwell,available
+8Q341276456,The Fault in Our Stars,John Green,issued
+9R231267891,Jane Eyre,Charlotte Brontë,available
+0S123456789,Wuthering Heights,Emily Brontë,issued
+1D535976800,The Clash of Civilization,Hunington,available
