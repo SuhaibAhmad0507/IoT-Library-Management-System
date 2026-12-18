@@ -1,25 +1,16 @@
 # IoT-Based Library Management System
 
+![IoT-Based Library Management System](Screenshots/cover.png)
+
 An RFID-enabled Library Management System developed as an **Object-Oriented Programming (OOP) semester project** using C++, Qt Creator, Arduino Nano, and RC522 RFID technology.
 
-## Project Overview
+## Overview
 
-The project aims to simplify library operations through RFID-based book identification and a desktop graphical user interface.
+The IoT-Based Library Management System is designed to simplify library operations through RFID-based book identification and a desktop graphical user interface.
 
-An Arduino Nano connected to an RC522 RFID reader reads the unique identifiers (UIDs) of RFID cards or tags and transmits them to the desktop application through serial communication.
+The system integrates an Arduino Nano with an RC522 RFID reader to identify books using their unique RFID tags. The Arduino communicates with the Qt desktop application through serial communication.
 
-The desktop application is developed using C++ and Qt Creator. Text files are used for persistent data storage.
-
-## Technologies Used
-
-- C++
-- Object-Oriented Programming (OOP)
-- Qt Creator / Qt 6
-- Arduino Nano
-- MFRC522 RFID Reader
-- SPI Communication
-- Serial Communication
-- Text File Handling
+The application manages books, library users, issuing, returning, and inventory records. Text files are used for persistent data storage.
 
 ## Features
 
@@ -27,9 +18,23 @@ The desktop application is developed using C++ and Qt Creator. Text files are us
 - Library user registration
 - RFID-based book identification
 - Book issuing and returning
-- Book search functionality
+- Book and user search
 - Library inventory management
-- Text-file-based data persistence
+- Text-file-based data storage
+- Desktop graphical user interface
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| C++ | Application development |
+| Object-Oriented Programming | Software design |
+| Qt Creator / Qt 6 | Desktop GUI |
+| Arduino Nano | Hardware controller |
+| MFRC522 RC522 | RFID identification |
+| SPI | RFID communication |
+| Serial Communication | Arduino-to-PC communication |
+| Text Files | Persistent data storage |
 
 ## Hardware Components
 
@@ -37,31 +42,31 @@ The desktop application is developed using C++ and Qt Creator. Text files are us
 - MFRC522 RFID Reader
 - RFID Cards / Tags
 - Buzzer
-- Connecting wires
+- Jumper wires
 
-## Hardware Connections
+## Hardware Wiring
 
-### RC522 RFID Reader to Arduino Nano
+### RC522 RFID Reader → Arduino Nano
 
-| RC522 Pin | Arduino Nano |
+| RC522 Pin | Arduino Nano Pin |
 |---|---|
 | SDA / SS | D10 |
 | SCK | D13 |
 | MOSI | D11 |
 | MISO | D12 |
-| IRQ | Not Connected |
+| IRQ | Not connected |
 | GND | GND |
 | RST | D9 |
 | 3.3V | 3.3V |
 
-### Buzzer to Arduino Nano
+### Buzzer → Arduino Nano
 
-| Buzzer Pin | Arduino Nano |
+| Buzzer Pin | Arduino Nano Pin |
 |---|---|
 | Positive (+) | D2 |
 | Negative (-) | GND |
 
-**Important:** The RC522 operates at 3.3V. Do not connect its power input to 5V. A suitable logic-level shifter is recommended between the 5V Arduino Nano outputs and the RC522 inputs.
+**Hardware Note:** The RC522 operates at 3.3V. Never connect its VCC to 5V. A suitable logic-level shifter is recommended between the 5V Arduino Nano outputs and the RC522 input signals. Use an appropriate driver if your buzzer requires more current than an Arduino GPIO can provide.
 
 ## Arduino Firmware Setup
 
@@ -76,15 +81,22 @@ The desktop application is developed using C++ and Qt Creator. Text files are us
 
 ## Serial Communication
 
-The Arduino communicates with the desktop application through USB serial communication.
+The Arduino communicates with the Qt desktop application through USB serial communication.
 
-- Baud Rate: 9600
-- Arduino Serial Output: RFID UID
-- Buzzer Feedback: 100 ms beep after successful RFID reading
+| Parameter | Configuration |
+|---|---|
+| Baud Rate | 9600 |
+| RFID Reader | MFRC522 |
+| Communication | USB Serial |
+| Arduino | Nano |
+
+When an RFID card is detected, its UID is transmitted through the serial interface. The buzzer provides audio feedback after a successful scan.
 
 ## Data Storage
 
-The application uses text files for storing and retrieving library records. No SQL database is used in the current implementation.
+The current implementation uses **text-file-based storage** for saving and retrieving library records.
+
+No SQL database is used in this version.
 
 ## Project Structure
 
@@ -96,30 +108,35 @@ IoT-Library-Management-System/
 │       └── RFID_Reader.ino
 │
 ├── Qt_Application/
+│   └── (Qt application source files)
+│
 ├── Data/
+│   └── (Text-based data files)
+│
 ├── Documentation/
+│
 ├── Screenshots/
+│   └── cover.png
+│
 ├── README.md
 └── .gitignore
 ```
 
 ## Team Members
 
-- Suhaib Ahmad
-- Muhammad Rehan Khan
+- **Suhaib Ahmad**
+- **Muhammad Rehan Khan**
 
 ## Academic Context
 
-Developed as a semester project for the Object-Oriented Programming (OOP) course.
+Developed as a semester project for the **Object-Oriented Programming (OOP)** course.
+
+The project demonstrates the practical application of C++, object-oriented programming, GUI development, file handling, hardware interfacing, and serial communication.
 
 ## Future Improvements
 
 - Database integration
-- Advanced library analytics and reporting
+- Advanced reporting and analytics
 - Enhanced user authentication
 - Improved inventory management
 - Additional RFID-based automation
-
-## License
-
-MIT License
